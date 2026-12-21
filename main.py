@@ -1,7 +1,7 @@
 """Funniest One-Line Excuse for Hitting Snooze.
 
 Draft thinking, kept with the entry. First draft begged for five minutes because the bed was warm; true, but every entrant would write it.
-Revision makes the dream itself the excuse: he was being promoted to an on-time person, so snoozing becomes professional courtesy.
+Revision (second pass) makes the dream itself the excuse: he was being promoted to an on-time person, so snoozing becomes professional courtesy.
 
 Gate: 1 to 200 characters, one line. The audit layer
 (--selftest / --audit) re-derives length, anchors, word shape and a
